@@ -1,4 +1,4 @@
- package HomeWork1;
+package HomeWork1;
 public class BankAccount {
     private final String accountNumber;
     public BankAccount(String accountNumber){
